@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VisionAssist</string>
+
+    <!-- Spoken System Prompts (strictly <= 12 words per NFR-02) -->
+    <string name="voice_prompt_ready">VisionAssist is ready</string>
+    <string name="voice_prompt_safety_disclaimer">Alerts assist your awareness only; stay cautious while walking.</string>
+    <string name="voice_prompt_ask_destination">Where would you like to go?</string>
+    <string name="voice_prompt_repeat_destination">I did not catch that. Where would you like to go?</string>
+    <string name="voice_prompt_destination_aborted">Could not understand destination. Returning to idle.</string>
+    <string name="voice_prompt_destination_not_found">Place not found. Please say another destination.</string>
+    <string name="voice_prompt_confirm_destination_suffix">Is this destination correct? Say Yes or No.</string>
+    <string name="voice_prompt_repeat_confirmation">Please say Yes, No, or Cancel.</string>
+    <string name="voice_prompt_confirmation_aborted">Confirmation unclear. Returning to idle.</string>
+    <string name="voice_prompt_destination_confirmed">Destination confirmed. Starting navigation.</string>
+    <string name="voice_prompt_navigation_stopped">Navigation stopped</string>
+    <string name="voice_prompt_no_active_navigation">No active navigation session</string>
+    <string name="voice_prompt_cancelled">Request cancelled. Returning to idle.</string>
+    <string name="voice_prompt_repeat_stop">Please say Stop navigation or Cancel.</string>
+    <string name="voice_prompt_stop_unclear">Command unclear. Navigation remains active.</string>
+    <string name="voice_prompt_mic_permission_required">Microphone permission is required to use VisionAssist.</string>
+    <string name="voice_prompt_init_failed">Initialization failed. Say Retry or Cancel.</string>
+    <string name="voice_prompt_retrying">Retrying now.</string>
+    <string name="voice_prompt_arrived">You have arrived to your destination</string>
+
+    <!-- Obstacle Alert Templates (<= 12 words) -->
+    <string name="voice_obstacle_ahead_template">%1$s ahead %2$s</string>
+    <string name="voice_zone_left">left</string>
+    <string name="voice_zone_center">center</string>
+    <string name="voice_zone_right">right</string>
+
+    <!-- Vosk Offline Grammar Phrases -->
+    <string name="voice_grammar_unk">[unk]</string>
+    <string-array name="voice_grammar_wake_word">
+        <item>hey vision</item>
+    </string-array>
+    <string-array name="voice_grammar_active_session">
+        <item>stop navigation</item>
+        <item>cancel</item>
+        <item>retry</item>
+        <item>repeat</item>
+    </string-array>
+
+    <!-- Intent Keyword Lists (Localized for IntentClassifier) -->
+    <string-array name="voice_keywords_yes">
+        <item>yes</item>
+        <item>yeah</item>
+        <item>yep</item>
+        <item>correct</item>
+        <item>confirm</item>
+        <item>confirmed</item>
+        <item>affirmative</item>
+        <item>right</item>
+        <item>okay</item>
+        <item>ok</item>
+        <item>sure</item>
+    </string-array>
+
+    <string-array name="voice_keywords_no">
+        <item>no</item>
+        <item>nope</item>
+        <item>wrong</item>
+        <item>incorrect</item>
+        <item>negative</item>
+        <item>change</item>
+        <item>different</item>
+    </string-array>
+
+    <string-array name="voice_keywords_cancel">
+        <item>cancel</item>
+        <item>cancel navigation</item>
+        <item>abort</item>
+        <item>never mind</item>
+        <item>nevermind</item>
+        <item>exit</item>
+        <item>quit</item>
+    </string-array>
+
+    <string-array name="voice_keywords_stop_navigation">
+        <item>stop navigation</item>
+        <item>stop</item>
+        <item>end navigation</item>
+        <item>halt navigation</item>
+        <item>stop route</item>
+        <item>end route</item>
+    </string-array>
+
+    <string-array name="voice_keywords_retry">
+        <item>retry</item>
+        <item>try again</item>
+        <item>reconnect</item>
+    </string-array>
+
+    <string-array name="voice_keywords_repeat">
+        <item>repeat</item>
+        <item>say again</item>
+        <item>say that again</item>
+        <item>pardon</item>
+    </string-array>
+</resources>
